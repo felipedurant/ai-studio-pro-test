@@ -1,0 +1,6 @@
+{
+  "name": "Carona Acadêmica",
+  "description": "Plataforma de caronas universitárias para compartilhamento de custos, rastreamento em tempo real, chat integrado e avaliações de segurança.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
